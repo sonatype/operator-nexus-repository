@@ -18,7 +18,7 @@ spec:
       containers:
         - name: nexus-repository-ha-operator-certified
           # Replace this with the built image name
-          image: registry.connect.redhat.com/sonatype/nexus-repository-ha-operator-certified@sha256:38983591a2635ce8bf8971ce6005a7f9ee4c3d2d377a75355d3df8e8c7a4c3a4
+          image: registry.connect.redhat.com/sonatype/nexus-repository-ha-operator-certified@sha256:221efa8bc4c819f7257715f44b731e5cbb736d82f7dceab805e0be2eb8e7622c
           imagePullPolicy: Always
           securityContext:
             allowPrivilegeEscalation: false
@@ -36,4 +36,4 @@ spec:
             - name: OPERATOR_NAME
               value: "nexus-repository-ha-operator-certified"
             - name: RELATED_IMAGE_NEXUS
-              value: registry.connect.redhat.com/sonatype/nexus-repository-manager@sha256:f277c793548ce56588acadda84c565fd144e134cbb8ffce78971e1d77657034b
+              value: registry.connect.redhat.com/sonatype/nexus-repository-manager@sha256:f983e69464d2a693b963336024bd635ea8e14bf6a596656cd84d5f77f00bb07f
